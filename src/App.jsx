@@ -14,6 +14,11 @@ const projects = [
     title: "BuyNow Ecosystem",
     description: "A local-commerce platform for Bangladesh: Customer, Partner and Rider apps live on Google Play, an internal Admin app, and a Node.js backend with Firebase on Render. Down payments, live order tracking, one-time delivery codes and Bangladesh Post parcel jobs.",
     tags: ["Kotlin", "Jetpack Compose", "Node.js", "Firebase", "Render"],
+    apps: [
+      { name: "BuyNow", url: "https://play.google.com/store/apps/details?id=com.buynow.app" },
+      { name: "Partner", url: "https://play.google.com/store/apps/details?id=com.buynow.vendor" },
+      { name: "Rider", url: "https://play.google.com/store/apps/details?id=com.buynow.rider" }
+    ],
     type: "Marketplace platform",
     visual: "dashboard",
     url: "https://play.google.com/store/apps/details?id=com.buynow.app"
@@ -152,6 +157,7 @@ function App() {
                 <div className="project-title-row"><h3>{project.title}</h3><a href={project.url} target="_blank" rel="noreferrer" aria-label={`View ${project.title}`}><ArrowUpRight size={21}/></a></div>
                 <p>{project.description}</p>
                 <div className="tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div>
+                {project.apps && <div className="app-links">{project.apps.map(app => <a key={app.name} href={app.url} target="_blank" rel="noreferrer"><Smartphone size={13}/> {app.name} on Google Play</a>)}</div>}
               </article>
             ))}
           </div>
