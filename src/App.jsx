@@ -6,12 +6,14 @@ import {
 } from "lucide-react";
 
 const GITHUB = "https://github.com/joynulabadin095-collab";
+const EMAIL = "joynulabadin095@gmail.com";
+const PLAY = "https://play.google.com/store/apps/dev?id=6514104034641015497";
 
 const projects = [
   {
     title: "BuyNow Ecosystem",
-    description: "A local-marketplace platform: Customer, Partner and Rider apps live on Google Play, plus an Admin app and a Node.js backend that auto-deploys on Render.",
-    tags: ["Android", "Node.js", "Express", "Firebase", "Render"],
+    description: "A local-commerce platform for Bangladesh: Customer, Partner and Rider apps live on Google Play, an internal Admin app, and a Node.js backend with Firebase on Render. Down payments, live order tracking, one-time delivery codes and Bangladesh Post parcel jobs.",
+    tags: ["Kotlin", "Jetpack Compose", "Node.js", "Firebase", "Render"],
     type: "Marketplace platform",
     visual: "dashboard",
     url: "https://play.google.com/store/apps/details?id=com.buynow.app"
@@ -59,7 +61,7 @@ const projects = [
   }
 ];
 
-const skills = ["Node.js", "Express", "Firebase", "REST APIs", "Argon2id & JWT Auth", "Render", "GitHub Actions", "Android Apps", "Godot", "AI-assisted Development"];
+const skills = ["Kotlin", "Jetpack Compose", "Node.js", "Express", "Firebase & Firestore", "Push Notifications", "REST APIs", "Argon2id & JWT Auth", "Render", "GitHub Actions", "Godot", "AI-assisted Development"];
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -77,7 +79,7 @@ function App() {
       <header className="topbar glass">
         <a className="brand" href="#home" onClick={() => closeMenu("Home")} aria-label="Joynul home">
           <span className="brand-mark">J</span>
-          <span className="brand-copy"><strong>Joynul</strong><small>Backend Developer</small></span>
+          <span className="brand-copy"><strong>Joynul</strong><small>Android & Backend Developer</small></span>
         </a>
         <button className="menu-toggle icon-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
           {menuOpen ? <X /> : <Menu />}
@@ -95,17 +97,19 @@ function App() {
       <main>
         <section className="hero section-wrap" id="home">
           <div className="hero-copy">
-            <div className="availability"><span className="pulse" /> BACKEND DEVELOPER · BANGLADESH</div>
+            <div className="availability"><span className="pulse" /> ANDROID & BACKEND DEVELOPER · BANGLADESH</div>
             <p className="eyebrow">HELLO, I'M JOYNUL</p>
             <h1>Building Secure Backends<br />for <span>Mobile Apps.</span></h1>
-            <p className="hero-description">I build backend systems for mobile financial applications, and ship marketplace, education, community and game projects using an AI-assisted workflow with Google AI Studio and Claude.</p>
+            <p className="hero-description">I’m a developer at Joynul’s Software Labs. I build backend systems for mobile apps, native Android apps in Kotlin and Jetpack Compose, and the Node.js and Firebase backends behind them, for local commerce in Bangladesh.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#projects"><span className="play">▶</span> View My Work <ArrowRight size={17} /></a>
-              <a className="button button-outline" href={GITHUB} target="_blank" rel="noreferrer"><Github size={18} /> My GitHub</a>
+              <a className="button button-outline" href={`mailto:${EMAIL}`}><Mail size={18} /> Contact Me</a>
             </div>
             <div className="hero-socials">
               <span>FIND ME ON</span>
               <a href={GITHUB} target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={18}/></a>
+              <a href={PLAY} target="_blank" rel="noreferrer" aria-label="Google Play"><Smartphone size={18}/></a>
+              <a href={`mailto:${EMAIL}`} aria-label="Email"><Mail size={18}/></a>
             </div>
           </div>
           <div className="hero-art" aria-label="Abstract developer illustration">
@@ -160,15 +164,15 @@ function App() {
 
         <section className="contact-panel glass section-wrap" id="contact">
           <div className="contact-orb"/>
-          <div><p className="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let’s build something<br/><em>amazing together.</em></h2><p>Have an idea, a question, or just want to say hello? Reach out through my GitHub.</p></div>
-          <a className="button button-primary" href={GITHUB} target="_blank" rel="noreferrer"><Github size={18}/> Get In Touch <ArrowRight size={17}/></a>
+          <div><p className="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let’s build something<br/><em>amazing together.</em></h2><p>Have an idea, a question, or just want to say hello? Email is best: {EMAIL}.</p></div>
+          <a className="button button-primary" href={`mailto:${EMAIL}`}><Mail size={18}/> Get In Touch <ArrowRight size={17}/></a>
         </section>
       </main>
 
       <footer className="footer section-wrap">
         <a className="footer-brand" href="#home"><span className="brand-mark">J</span><span>Designed & built by <b>Joynul</b></span></a>
         <span className="copyright">© {new Date().getFullYear()} · All rights reserved</span>
-        <div className="footer-links"><a href={GITHUB} target="_blank" rel="noreferrer" aria-label="GitHub"><Github/></a></div>
+        <div className="footer-links"><a href={GITHUB} target="_blank" rel="noreferrer" aria-label="GitHub"><Github/></a><a href={PLAY} target="_blank" rel="noreferrer" aria-label="Google Play"><Smartphone/></a><a href={`mailto:${EMAIL}`} aria-label="Email"><Mail/></a></div>
       </footer>
     </div>
   );

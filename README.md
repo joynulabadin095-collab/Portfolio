@@ -1,4 +1,4 @@
-# Joynul — Backend Developer Portfolio
+# Joynul — Android & Backend Developer Portfolio
 
 A responsive React + Vite portfolio inspired by the dark blue/purple glassmorphism mockup.
 
@@ -24,7 +24,7 @@ npm run preview
 
 ## Customize before publishing
 
-- Add an email address or more social links in `src/App.jsx` (only GitHub is linked for now).
+- Links (GitHub, Google Play developer page, email) are set at the top of `src/App.jsx`.
 - Update project repository links and descriptions in the `projects` array.
 - Edit the `skills` list as your experience grows.
 - Repos that are private will show a 404 to visitors; link a live site or Play Store page instead.
